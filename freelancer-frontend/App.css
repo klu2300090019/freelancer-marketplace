@@ -1,0 +1,6 @@
+.page-container {
+  margin-top: 80px; /* reduced space */
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #e6e6fa, #fefefe); /* pastel lavender */
+}
